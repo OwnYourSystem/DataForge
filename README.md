@@ -15,13 +15,14 @@ writes to the platform that it reads.
 - Decision to change direction: [docs/adr/005-change-impact-tool.md](docs/adr/005-change-impact-tool.md)
 - Desk research method and gate: [docs/research/method.md](docs/research/method.md)
 - Reference platform (Terraform): [infra/README.md](infra/README.md)
+- Backlog for industry fit (proposed): [docs/backlog.md](docs/backlog.md)
 
 ## Status
 
 | Area | State |
 |---|---|
 | Reference platform on Azure (Terraform) | Written and validated. **Not applied** |
-| Desk research on boundary incidents | **Not started** |
+| Desk research on boundary incidents | **Done.** Check 1 fails by 1 (14 of 15). Decision pending |
 | Collectors, graph, impact engine | **Not started** |
 | Learning portal | **Archived.** See below |
 
